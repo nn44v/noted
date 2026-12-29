@@ -7,6 +7,12 @@
       "name": "Mojangles",
       "url": "https://github.com/nn44v/Minecraft/raw/refs/heads/main/fonts/Minecraft_patched.ttf",
       "format": "truetype"
+    },  
+    {
+      "name": "QDBetterComicSans",
+      "url": "https://github.com/nn44v/Minecraft/raw/refs/heads/main/fonts/QDBetterComicSans_patched.ttf",
+      "format": "truetype"
     }  
   ]
+
 }
